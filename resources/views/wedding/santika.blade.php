@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baba</title>
+    <link rel="stylesheet" href="{{ asset('style.css') }}">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="nav">
+        <div class="nav-left">
+            <img src="{{ asset('logo/logo_kagoem.png') }}" class="logo-kagoem" alt="Kaia Logo">
+            <img src="{{ asset('logo/Logo_baba[1].PNG') }}" class="logo-baba" alt="Baba Logo">
+            <img src="{{ asset('logo/logo_Kaia.png') }}" class="logo-kaia" alt="Baba Logo">
+        </div>
+    </header>
+
+     <section class="wedding-section">
+
+    <div class="gallery-grid">
+
+         <a href="{{ url('/gallery/ayu-and-ralan') }}" class="card">
+            <img src="{{ asset('foto_ayu/31.jpg') }}" alt="">
+            <p>Ayu & Ralan</p>
+        </a>
+
+        <a href="{{ url('/gallery/nila-and-erlangga') }}" class="card">
+            <img src="{{ asset('foto_nila/3.png') }}" alt="">
+            <p> & </p>
+        </a>
+
+        <a href="wedding6.html" class="card">
+            <img src="{{ asset('5DMF0314.jpg') }}" alt="">
+            <p> & </p>
+        </a>
+
+        <a href="wedding7.html" class="card">
+            <img src="{{ asset('5DMF0314.jpg') }}" alt="">
+            <p> & </p>
+        </a>
+
+        <a href="wedding8.html" class="card">
+            <img src="{{ asset('5DMF0314.jpg') }}" alt="">
+            <p> & </p>
+        </a>
+
+        <a href="wedding9.html" class="card">
+            <img src="{{ asset('5DMF0314.jpg') }}" alt="">
+            <p> & </p>
+</body>
+</html>

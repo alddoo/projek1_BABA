@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baba</title>
+    <link rel="stylesheet" href="{{ asset('style.css') }}">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="nav">
+        <div class="nav-left">
+            <img src="{{ asset('logo/logo_kagoem.png') }}" class="logo-kagoem" alt="Kaia Logo">
+            <img src="{{ asset('logo/Logo_baba[1].PNG') }}" class="logo-baba" alt="Baba Logo">
+            <img src="{{ asset('logo/logo_Kaia.png') }}" class="logo-kaia" alt="Baba Logo">
+        </div>
+    </header>
+
+     <section class="wedding-section">
+
+    <div class="gallery-grid">
+
+         <a href="{{ url('/gallery/fira-and-rizki') }}" class="card">
+            <img src="{{ asset('foto_fira/vira&rizki.jpg') }}" alt="">
+            <p>Fira & Rizki</p>
+        </a>
+
+        <a href="{{ url('/gallery/naura-and-heri') }}" class="card">
+            <img src="{{ asset('foto_naura/20.jpg') }}" alt="">
+            <p>Naura & Heri</p>
+        </a>
+
+        <a href="{{ url('/gallery/refo-and-fadillah') }}" class="card">
+            <img src="{{ asset('foto_refo/4.jpg') }}" alt="">
+            <p>Refo & Fadillah</p>
+        </a>
+
+        <a href="wedding7.html" class="card">
+            <img src="{{ asset('5DMF0314.jpg') }}" alt="">
+            <p> & </p>
+        </a>
+
+        <a href="wedding8.html" class="card">
+            <img src="{{ asset('5DMF0314.jpg') }}" alt="">
+            <p> & </p>
+        </a>
+
+        <a href="wedding9.html" class="card">
+            <img src="{{ asset('5DMF0314.jpg') }}" alt="">
+            <p> & </p>
+</body>
+</html>
