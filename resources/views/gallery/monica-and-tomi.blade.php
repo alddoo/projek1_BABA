@@ -11,17 +11,17 @@
     <!-- HEADER -->
     <header class="nav">
         <div class="nav-left">
-            <img src="{{ asset('logo/logo_kagoem.png') }}" class="logo-kagoem" alt="Kaia Logo">
-            <img src="{{ asset('logo/Logo_baba[1].PNG') }}" class="logo-baba" alt="Baba Logo">
-            <img src="{{ asset('logo/logo_Kaia.png') }}" class="logo-kaia" alt="Baba Logo">
+            <img src="{{ asset('img/logo/logo_kagoem.png') }}" class="logo-kagoem" alt="Kaia Logo">
+            <img src="{{ asset('img/logo/Logo_baba[1].PNG') }}" class="logo-baba" alt="Baba Logo">
+            <img src="{{ asset('img/logo/logo_Kaia.png') }}" class="logo-kaia" alt="Baba Logo">
         </div>
     </header>
 
     <div class="gallery">
-    <img src="{{ asset('foto_monica/monica.jpg') }}" alt="Foto 1">
-    <img src="{{ asset('foto_monica/monica1.jpg') }}" alt="Foto 1">
-    <img src="{{ asset('foto_monica/monica2.jpg') }}" alt="Foto 1">
-    <img src="{{ asset('foto_monica/monica3.jpg') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_monica/monica.jpg') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_monica/monica1.jpg') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_monica/monica2.jpg') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_monica/monica3.jpg') }}" alt="Foto 1">
    
     
   </div>

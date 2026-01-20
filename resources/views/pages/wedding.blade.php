@@ -30,52 +30,56 @@
     <div class="gallery-grid">
 
  <a href="{{ url('/wedding/golden') }}" class="card">
-            <img src="{{ asset('BALLROOM/GOLDEN.jpg') }}" alt="">
+            <img src="{{ asset('img/BALLROOM/GOLDEN.jpg') }}" alt="Gedung Golden Sriwijaya">
             <p>Gedung Golden Sriwijaya</p>
         </a>
 
         <a href="{{ url('/wedding/atyasa') }}" class="card">
-            <img src="{{ asset('BALLROOM/ATYASA.jpg') }}" alt="">
+            <img src="{{ asset('img/BALLROOM/ATYASA.jpg') }}" alt="Gedung Atyasa">
             <p>Gedung Atyasa</p>
         </a>
 
         <a href="{{ url('/wedding/taciro') }}" class="card">
-            <img src="{{ asset('BALLROOM/TACIRO.jpg') }}" alt="">
+            <img src="{{ asset('img/BALLROOM/TACIRO.jpg') }}" alt="Gedung Taciro">
             <p>Gedung Taciro</p>
         </a>
 
         <a href="{{ url('/wedding/thesultan') }}" class="card">
-            <img src="{{ asset('BALLROOM/THE SULTAN.jpg') }}" alt="">
+            <img src="{{ asset('img/BALLROOM/THE SULTAN.jpg') }}" alt="Gedung The Sultan">
             <p>Gedung The Sultan</p>
         </a>
 
         <a href="{{ url('/wedding/soma') }}" class="card">
-            <img src="{{ asset('BALLROOM/SOMA.jpg') }}" alt="">
+            <img src="{{ asset('img/BALLROOM/SOMA.jpg') }}" alt="Soma Grand Ballroom">
             <p>Soma Grand Ballroom</p>
         </a>
 
         <a href="{{ url('/wedding/pusri') }}" class="card">
-            <img src="{{ asset('BALLROOM/pursi.jpg') }}" alt="">
+            <img src="{{ asset('img/BALLROOM/pursi.jpg') }}" alt="Pusri Grand Ballroom">
             <p>Pusri Grand Ballroom</p>
         </a>
 
         <a href="{{ url('/wedding/thezuri') }}" class="card">
-            <img src="{{ asset('BALLROOM/THE ZURI.jpg') }}" alt="">
+            <img src="{{ asset('img/BALLROOM/THE ZURI.jpg') }}" alt="Gedung The Zuri">
             <p>Gedung The Zuri</p>
         </a>
 
         <a href="{{ url('/wedding/al-azar') }}" class="card">
-            <img src="{{ asset('BALLROOM/AL-AZHAR.jpg') }}" alt="">
+            <img src="{{ asset('img/BALLROOM/AL-AZHAR.jpg') }}" alt="Gedung Al azhar">
             <p>Gedung Al azhar</p>
         </a>
 
         <a href="{{ url('/wedding/santika') }}" class="card">
-            <img src="{{ asset('BALLROOM/SANTIKA.jpg') }}" alt="">
+            <img src="{{ asset('img/BALLROOM/SANTIKA.jpg') }}" alt="Gedung Santika">
             <p>Gedung Santika</p>
+        </a>
 
         <a href="{{ url('/wedding/km7') }}" class="card">
-            <img src="{{ asset('BALLROOM/KM7.jpg') }}" alt="">
+            <img src="{{ asset('img/BALLROOM/KM7.jpg') }}" alt="Gedung KM 7">
             <p>Gedung KM 7</p>
+        </a>
 
-</body>
+    </div>
+
+   </section>
 </html>

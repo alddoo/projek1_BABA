@@ -12,9 +12,9 @@
     <!-- HEADER -->
     <header class="nav">
         <div class="nav-left">
-            <img src="{{ asset('logo/logo_kagoem.png') }}" class="logo-kagoem" alt="Kaia Logo">
-            <img src="{{ asset('logo/Logo_baba[1].PNG') }}" class="logo-baba" alt="Baba Logo">
-            <img src="{{ asset('logo/logo_Kaia.png') }}" class="logo-kaia" alt="Baba Logo">
+            <img src="{{ asset('img/logo/logo_kagoem.png') }}" class="logo-kagoem" alt="Kaia Logo">
+            <img src="{{ asset('img/logo/Logo_baba[1].PNG') }}" class="logo-baba" alt="Baba Logo">
+            <img src="{{ asset('img/logo/logo_Kaia.png') }}" class="logo-kaia" alt="Baba Logo">
         </div>
 
         <nav class="nav-right">
@@ -28,7 +28,7 @@
 
     <!-- Bagian 1 -->
     <div class="section">
-        <img src="{{ asset('foto_Lamaran/Firhan&dina1.jpg') }}" alt="foto">
+        <img src="{{ asset('img/foto_Lamaran/Firhan&dina1.jpg') }}" alt="foto">
         <p>
             Aku tidak menjanjikan hidup yang sempurna, tapi aku berjanji akan selalu berusaha 
             membahagiakanmu, menjagamu, dan mencintaimu dalam setiap keadaan. 
@@ -38,7 +38,7 @@
 
     <!-- Bagian 2 -->
     <div class="section reverse">
-        <img src="{{ asset('foto_Lamaran/Mia&Firli1.jpg') }}" alt="foto">
+        <img src="{{ asset('img/foto_Lamaran/Mia&Firli1.jpg') }}" alt="foto">
         <p>
             Aku tidak menjanjikan hidup yang sempurna, tapi aku berjanji akan selalu berusaha 
             membahagiakanmu, menjagamu, dan mencintaimu dalam setiap keadaan. 
@@ -48,7 +48,7 @@
 
     <!-- Bagian 3 -->
     <div class="section">
-        <img src="{{ asset('foto_Lamaran/Firhan&dina1.jpg') }}" alt="foto">
+        <img src="{{ asset('img/foto_Lamaran/Firhan&dina1.jpg') }}" alt="foto">
         <p>
             Aku tidak menjanjikan hidup yang sempurna, tapi aku berjanji akan selalu berusaha 
             membahagiakanmu, menjagamu, dan mencintaimu dalam setiap keadaan. 
@@ -58,7 +58,7 @@
 
     <!-- Bagian 2 -->
     <div class="section reverse">
-        <img src="{{ asset('foto_Lamaran/Firhan&dina2.jpg') }}" alt="foto">
+        <img src="{{ asset('img/foto_Lamaran/Firhan&dina2.jpg') }}" alt="foto">
         <p>
             Aku tidak menjanjikan hidup yang sempurna, tapi aku berjanji akan selalu berusaha 
             membahagiakanmu, menjagamu, dan mencintaimu dalam setiap keadaan. 
@@ -68,7 +68,7 @@
 
      <!-- Bagian 3 -->
     <div class="section">
-        <img src="{{ asset('foto_Lamaran/Mia&Firli1.jpg') }}" alt="foto">
+        <img src="{{ asset('img/foto_Lamaran/Mia&Firli1.jpg') }}" alt="foto">
         <p>
             Aku tidak menjanjikan hidup yang sempurna, tapi aku berjanji akan selalu berusaha 
             membahagiakanmu, menjagamu, dan mencintaimu dalam setiap keadaan. 
@@ -78,7 +78,7 @@
 
       <!-- Bagian 2 -->
     <div class="section reverse">
-        <img src="{{ asset('foto_Lamaran/Mia&Firli2.jpg') }}" alt="foto">
+        <img src="{{ asset('img/foto_Lamaran/Mia&Firli2.jpg') }}" alt="foto">
         <p>
             Aku tidak menjanjikan hidup yang sempurna, tapi aku berjanji akan selalu berusaha 
             membahagiakanmu, menjagamu, dan mencintaimu dalam setiap keadaan. 

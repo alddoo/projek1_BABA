@@ -11,9 +11,9 @@
     <!-- HEADER -->
     <header class="nav">
         <div class="nav-left">
-            <img src="{{ asset('logo/logo_kagoem.png') }}" class="logo-kagoem" alt="Kaia Logo">
-            <img src="{{ asset('logo/Logo_baba[1].PNG') }}" class="logo-baba" alt="Baba Logo">
-            <img src="{{ asset('logo/logo_Kaia.png') }}" class="logo-kaia" alt="Baba Logo">
+            <img src="{{ asset('img/logo/logo_kagoem.png') }}" class="logo-kagoem" alt="Kaia Logo">
+            <img src="{{ asset('img/logo/Logo_baba[1].PNG') }}" class="logo-baba" alt="Baba Logo">
+            <img src="{{ asset('img/logo/logo_Kaia.png') }}" class="logo-kaia" alt="Baba Logo">
         </div>
     </header>
 
@@ -22,12 +22,12 @@
     <div class="gallery-grid">
 
         <a href="{{ url('/gallery/raka-and-monica') }}" class="card">
-            <img src="{{ asset('foto_raka/27.jpg') }}" alt="">
+            <img src="{{ asset('img/foto_raka/27.jpg') }}" alt="">
             <p>Monica & Raka</p>
         </a>
 
         <a href="{{ url('/gallery/ara-and-farhan') }}" class="card">
-            <img src="{{ asset('foto_ara/24.jpg') }}" alt="">
+            <img src="{{ asset('img/foto_ara/24.jpg') }}" alt="">
             <p>Ara & Farhan</p>
         </a>
 

@@ -11,21 +11,21 @@
     <!-- HEADER -->
     <header class="nav">
         <div class="nav-left">
-            <img src="{{ asset('logo/logo_kagoem.png') }}" class="logo-kagoem" alt="Kaia Logo">
-            <img src="{{ asset('logo/Logo_baba[1].PNG') }}" class="logo-baba" alt="Baba Logo">
-            <img src="{{ asset('logo/logo_Kaia.png') }}" class="logo-kaia" alt="Baba Logo">
+            <img src="{{ asset('img/logo/logo_kagoem.png') }}" class="logo-kagoem" alt="Kaia Logo">
+            <img src="{{ asset('img/logo/Logo_baba[1].PNG') }}" class="logo-baba" alt="Baba Logo">
+            <img src="{{ asset('img/logo/logo_Kaia.png') }}" class="logo-kaia" alt="Baba Logo">
         </div>
     </header>
 
     <div class="gallery">
-    <img src="{{ asset('foto_Dinda/dinda1.JPG') }}" alt="Foto 1">
-    <img src="{{ asset('foto_Dinda/dinda2.JPG') }}" alt="Foto 1">
-    <img src="{{ asset('foto_Dinda/dinda3.JPG') }}" alt="Foto 1">
-    <img src="{{ asset('foto_Dinda/dinda4.JPG') }}" alt="Foto 1">
-    <img src="{{ asset('foto_Dinda/dinda5.JPG') }}" alt="Foto 1">
-    <img src="{{ asset('foto_Dinda/dinda6.JPG') }}" alt="Foto 1">
-    <img src="{{ asset('foto_Dinda/dinda7.JPG') }}" alt="Foto 1">
-    <img src="{{ asset('foto_Dinda/dinda8.JPG') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Dinda/dinda1.JPG') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Dinda/dinda2.JPG') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Dinda/dinda3.JPG') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Dinda/dinda4.JPG') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Dinda/dinda5.JPG') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Dinda/dinda6.JPG') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Dinda/dinda7.JPG') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Dinda/dinda8.JPG') }}" alt="Foto 1">
  
   </div>
    

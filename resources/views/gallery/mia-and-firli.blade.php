@@ -11,20 +11,20 @@
     <!-- HEADER -->
     <header class="nav">
         <div class="nav-left">
-            <img src="{{ asset('logo/logo_kagoem.png') }}" class="logo-kagoem" alt="Kaia Logo">
-            <img src="{{ asset('logo/Logo_baba[1].PNG') }}" class="logo-baba" alt="Baba Logo">
-            <img src="{{ asset('logo/logo_Kaia.png') }}" class="logo-kaia" alt="Baba Logo">
+            <img src="{{ asset('img/logo/logo_kagoem.png') }}" class="logo-kagoem" alt="Kaia Logo">
+            <img src="{{ asset('img/logo/Logo_baba[1].PNG') }}" class="logo-baba" alt="Baba Logo">
+            <img src="{{ asset('img/logo/logo_Kaia.png') }}" class="logo-kaia" alt="Baba Logo">
         </div>
     </header>
 
     <div class="gallery">
-    <img src="{{ asset('foto_Mia/Mia.jpg') }}" alt="Foto 1">
-    <img src="{{ asset('foto_Mia/Mia1.jpg') }}" alt="Foto 1">
-    <img src="{{ asset('foto_Mia/Mia2.jpg') }}" alt="Foto 1">
-    <img src="{{ asset('foto_Mia/Mia3.jpg') }}" alt="Foto 1">
-    <img src="{{ asset('foto_Mia/Mia4.jpg') }}" alt="Foto 1">
-    <img src="{{ asset('foto_Mia/Mia5.jpg') }}" alt="Foto 1">
-    <img src="{{ asset('foto_Mia/Mia6.jpg') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Mia/Mia.jpg') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Mia/Mia1.jpg') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Mia/Mia2.jpg') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Mia/Mia3.jpg') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Mia/Mia4.jpg') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Mia/Mia5.jpg') }}" alt="Foto 1">
+    <img src="{{ asset('img/foto_Mia/Mia6.jpg') }}" alt="Foto 1">
   </div>
    
 </body>

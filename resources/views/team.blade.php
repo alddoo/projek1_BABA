@@ -12,9 +12,9 @@
     <!-- HEADER -->
     <header class="nav">
         <div class="nav-left">
-            <img src="{{ asset('logo/logo_kagoem.png') }}" class="logo-kagoem" alt="Kaia Logo">
-            <img src="{{ asset('logo/Logo_baba[1].PNG') }}" class="logo-baba" alt="Baba Logo">
-            <img src="{{ asset('logo/logo_Kaia.png') }}" class="logo-kaia" alt="Baba Logo">
+            <img src="{{ asset('img/logo/logo_kagoem.png') }}" class="logo-kagoem" alt="Kaia Logo">
+            <img src="{{ asset('img/logo/Logo_baba[1].PNG') }}" class="logo-baba" alt="Baba Logo">
+            <img src="{{ asset('img/logo/logo_Kaia.png') }}" class="logo-kaia" alt="Baba Logo">
         </div>
 
         <nav class="nav-right">
@@ -44,19 +44,19 @@
 
     <section class="founders-section">
         <div class="founder-card founder">
-            <img src="{{ asset('anggota/Baba.png') }}" alt="Founder" class="founder-photo">
+            <img src="{{ asset('img/anggota/Baba.png') }}" alt="Founder" class="founder-photo">
             <a href="https://www.instagram.com/baba.wira" target="_blank" class="name-link"><p class="name">Baba Wira</p></a>
             <p class="role">Founder</p>
         </div>
 
         <div class="founder-card owner">
-            <img src="{{ asset('anggota/umi.png') }}" alt="Owner" class="founder-photo">
+            <img src="{{ asset('img/anggota/umi.png') }}" alt="Owner" class="founder-photo">
             <a href="https://www.instagram.com/fitrianaramadini" target="_blank" class="name-link"><p class="name">Umi Aci</p></a>
             <p class="role">Owner</p>
         </div>
 
     <div class="founder-card founder">
-        <img src="{{ asset('anggota/mia.png') }}" alt="Founder" class="founder-photo">
+        <img src="{{ asset('img/anggota/mia.png') }}" alt="Founder" class="founder-photo">
         <a href="https://www.instagram.com/mirandarmdh" target="_blank" class="name-link"><p class="name">Mia</p></a>
         <p class="role">HR keluarga BaBa</p>
     </div>
@@ -66,77 +66,77 @@
    <section class="member-grid">
 
     <div class="member-card">
-        <img src="{{ asset('anggota/nabilah.png') }}" alt="nabilah" class="member-photo">
+        <img src="{{ asset('img/anggota/nabilah.png') }}" alt="nabilah" class="member-photo">
         <a href="https://www.instagram.com/nabilahfebiyanti" target="_blank" class="name-link"><p class="name">nabilah</p></a>
         <p class="role">Wedding Assistant</p>
     </div>
     <div class="member-card">
-        <img src="{{ asset('anggota/verenanda.png') }}" alt="Rizki" class="member-photo">
+        <img src="{{ asset('img/anggota/verenanda.png') }}" alt="Rizki" class="member-photo">
         <a href="https://www.instagram.com/vrnanda_" target="_blank" class="name-link"><p class="name">Verenanda</p></a>
         <p class="role">Wedding Assistant</p>
     </div>
     <div class="member-card">
-        <img src="{{ asset('anggota/sarah.png') }}" alt="sarah" class="member-photo">
+        <img src="{{ asset('img/anggota/sarah.png') }}" alt="sarah" class="member-photo">
         <a href="https://www.instagram.com/aisyhsarah" target="_blank" class="name-link"><p class="name">Sarah</p></a>
         <p class="role">Wedding Assistant</p>
     </div>
     <div class="member-card">
-        <img src="{{ asset('anggota/kaknagieb.jpg') }}" alt="Nagieb" class="member-photo">
+        <img src="{{ asset('img/anggota/kaknagieb.jpg') }}" alt="Nagieb" class="member-photo">
          <a href="https://www.instagram.com/nagiebsyhb" target="_blank" class="name-link"><p class="name">Nagieb</p></a>
         <p class="role">Socmed Specialist</p>
     </div>
     <div class="member-card">
-        <img src="{{ asset('anggota/yaya.png') }}" alt="Firli" class="member-photo">
+        <img src="{{ asset('img/anggota/yaya.png') }}" alt="Firli" class="member-photo">
         <a href="https://www.instagram.com/firlisamdora" target="_blank" class="name-link"><p class="name">Firli</p></a>
         <p class="role">project Manager</p>
     </div>
     <div class="member-card">
-        <img src="{{ asset('anggota/Thoha.png') }}" alt="Thoha" class="member-photo">
+        <img src="{{ asset('img/anggota/Thoha.png') }}" alt="Thoha" class="member-photo">
         <a href="https://www.instagram.com/thoharianss" target="_blank" class="name-link"><p class="name">Thoha</p></a>
         <p class="role">project Manager</p>
     </div>
     <div class="member-card">
-        <img src="{{ asset('anggota/yaser.png') }}" alt="yaser" class="member-photo">
+        <img src="{{ asset('img/anggota/yaser.png') }}" alt="yaser" class="member-photo">
         <a href="https://www.instagram.com/yassermuhammad_" target="_blank" class="name-link"><p class="name">Yasser</p></a>
         <p class="role">project Manager</p>
     </div>
     <div class="member-card">
-        <img src="{{ asset('anggota/rizki.png') }}" alt="Rizki" class="member-photo">
+        <img src="{{ asset('img/anggota/rizki.png') }}" alt="Rizki" class="member-photo">
         <a href="https://www.instagram.com/riskialfn" target="_blank" class="name-link"><p class="name">Rizki</p></a>
         <p class="role">project Manager</p>
     </div>
     <div class="member-card">
-        <img src="{{ asset('anggota/Toti.png') }}" alt="Rizki" class="member-photo">
+        <img src="{{ asset('img/anggota/Toti.png') }}" alt="Rizki" class="member-photo">
         <a href="https://www.instagram.com/adestianandita" target="_blank" class="name-link"><p class="name">Toty</p></a>
         <p class="role">project Manager</p>
     </div>
     <div class="member-card">
-        <img src="{{ asset('anggota/annisa.png') }}" alt="Rizki" class="member-photo">
+        <img src="{{ asset('img/anggota/annisa.png') }}" alt="Rizki" class="member-photo">
         <a href="https://www.instagram.com/annisaputrilss" target="_blank" class="name-link"><p class="name">Annisa pl</p></a>
         <p class="role">Personal Asisstent</p>
     </div>
     <div class="member-card">
-        <img src="{{ asset('anggota/Farah.png') }}" alt="Rizki" class="member-photo">
+        <img src="{{ asset('img/anggota/Farah.png') }}" alt="Rizki" class="member-photo">
         <a href="https://www.instagram.com/farah_fitrii" target="_blank" class="name-link"><p class="name">Farah</p></a>
         <p class="role">Personal Asisstent</p>
     </div>
     <div class="member-card">
-        <img src="{{ asset('anggota/Najmi.png') }}" alt="Rizki" class="member-photo">
+        <img src="{{ asset('img/anggota/Najmi.png') }}" alt="Rizki" class="member-photo">
         <a href="https://www.instagram.com/najmimaura" target="_blank" class="name-link"><p class="name">Najmi</p></a>
         <p class="role">Tim fitting</p>
     </div>
     <div class="member-card">
-    <img src="{{ asset('anggota/disha.png') }}" alt="Rizki" class="member-photo">
+    <img src="{{ asset('img/anggota/disha.png') }}" alt="Rizki" class="member-photo">
    <a href="https://www.instagram.com/dishayunita" target="_blank" class="name-link"><p class="name">Disha</p></a>
     <p class="role">Tim Fitting</p>
 </div>
     <div class="member-card">
-        <img src="{{ asset('anggota/Atia.png') }}" alt="Rizki" class="member-photo">
+        <img src="{{ asset('img/anggota/Atia.png') }}" alt="Rizki" class="member-photo">
         <a href="https://www.instagram.com/athia_wilma" target="_blank" class="name-link"><p class="name">athia</p></a>
         <p class="role">Tim Fitting</p>
     </div>
     <div class="member-card">
-        <img src="{{ asset('anggota/arias.png') }}" alt="Rizki" class="member-photo">
+        <img src="{{ asset('img/anggota/arias.png') }}" alt="Rizki" class="member-photo">
         <a href="https://www.instagram.com/ariasptriamlh" target="_blank" class="name-link"><p class="name">arias</p></a>
         <p class="role">Tim Konten</p>
     </div>
